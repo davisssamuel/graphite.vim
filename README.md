@@ -34,3 +34,7 @@ git submodule add https://github.com/davisssamuel/graphite.vim .vim/pack/plugins
 ```
 
 NOTE: be sure to run this inside your dotfiles repo.
+
+---
+
+Terminal colorschemes can be found in `extras`.
