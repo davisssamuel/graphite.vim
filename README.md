@@ -17,3 +17,20 @@ Obviously the colorscheme has defined more colors than these, but that is primar
 ---
 
 ![screenshot](screenshot.png)
+
+---
+
+To install, run:
+
+```
+mkdir -p ~/.vim/pack/plugins/start
+git clone --depth=1 https://github.com/davisssamuel/graphite.vim ~/.vim/pack/plugins/start
+```
+
+Alternatively, if you want to use this colorscheme in your own, version-controlled dotfiles, use:
+
+```
+git submodule add https://github.com/davisssamuel/graphite.vim .vim/pack/plugins/start/graphite
+```
+
+NOTE: be sure to run this inside your dotfiles repo.
