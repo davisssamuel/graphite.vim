@@ -261,6 +261,9 @@ call s:hi('rustEscape', s:moss_green, s:none, 'NONE')
 call s:hi('rustQuestionMark',       s:blue, s:none, 'NONE')
 call s:hi('rustStringContinuation', s:moss_green, s:none, 'NONE')
 
+" TOML files
+call s:hi('tomlTable', s:blue, s:none, 'NONE')
+
 " ============================================================================
 " Python syntax
 " ============================================================================
