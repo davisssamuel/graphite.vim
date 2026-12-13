@@ -226,6 +226,18 @@ call s:hi('Define',       s:fg, s:none, 'NONE')
 call s:hi('StorageClass', s:fg, s:none, 'NONE')
 
 " ============================================================================
+" Manpage syntax
+" ============================================================================
+
+call s:hi('manTitle',          s:slate_blue, s:none, 'bold')
+call s:hi('manSectionHeading', s:blue,       s:none, 'bold')
+call s:hi('manSubHeading',     s:fg,         s:none, 'bold')
+call s:hi('manOptionDesc',     s:purple,     s:none, 'NONE')
+call s:hi('manReference',      s:cyan,       s:none, 'NONE')
+call s:hi('manBold',           s:fg,         s:none, 'bold')
+call s:hi('manUnderline',      s:fg,         s:none, 'underline')
+
+" ============================================================================
 " Vimscript syntax
 " ============================================================================
 
