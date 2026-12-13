@@ -237,9 +237,11 @@ call s:hi('vimCommentTitle', s:yellow, s:none, 'bold')
 " Help syntax
 " ============================================================================
 
-call s:hi('helpHeadline',       s:fg,     s:none, 'bold,underline')
+call s:hi('helpHeadline',       s:fg,     s:none, 'bold')
+call s:hi('helpSectionDelim',   s:fg_muted, s:none, 'NONE')
 call s:hi('helpURL',            s:cyan,   s:none, 'underline')
 call s:hi('helpHyperJump',      s:cyan,   s:none, 'underline')
+call s:hi('helpHyperTextJump',  s:cyan,   s:none, 'underline')
 call s:hi('helpHyperTextEntry', s:cyan,   s:none, 'NONE')
 call s:hi('helpCommand',        s:blue,   s:none, 'NONE')
 call s:hi('helpExample',        s:green,  s:none, 'NONE')
