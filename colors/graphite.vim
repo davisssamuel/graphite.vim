@@ -253,6 +253,7 @@ call s:hi('vimCommentTitle', s:yellow, s:none, 'bold')
 call s:hi('rustStructure', s:fg, s:none, 'NONE')
 call s:hi('rustEnum',      s:fg, s:none, 'NONE')
 call s:hi('rustTrait',     s:fg, s:none, 'NONE')
+call s:hi('rustType',      s:fg, s:none, 'NONE')
 
 " Escapes
 call s:hi('rustEscape', s:moss_green, s:none, 'NONE')
