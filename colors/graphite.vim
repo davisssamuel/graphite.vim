@@ -226,24 +226,54 @@ call s:hi('Define',       s:fg, s:none, 'NONE')
 call s:hi('StorageClass', s:fg, s:none, 'NONE')
 
 " ============================================================================
-" Manpage syntax
-" ============================================================================
-
-call s:hi('manTitle',          s:slate_blue, s:none, 'bold')
-call s:hi('manSectionHeading', s:blue,       s:none, 'bold')
-call s:hi('manSubHeading',     s:fg,         s:none, 'bold')
-call s:hi('manOptionDesc',     s:purple,     s:none, 'NONE')
-call s:hi('manReference',      s:cyan,       s:none, 'NONE')
-call s:hi('manBold',           s:fg,         s:none, 'bold')
-call s:hi('manUnderline',      s:fg,         s:none, 'underline')
-
-" ============================================================================
 " Vimscript syntax
 " ============================================================================
 
 call s:hi('vimVarScope',     s:blue,   s:none, 'NONE')
 call s:hi('vimNotation',     s:purple, s:none, 'NONE')
 call s:hi('vimCommentTitle', s:yellow, s:none, 'bold')
+
+" ============================================================================
+" Help syntax
+" ============================================================================
+
+call s:hi('helpHeadline',       s:fg,     s:none, 'bold,underline')
+call s:hi('helpURL',            s:cyan,   s:none, 'underline')
+call s:hi('helpHyperJump',      s:cyan,   s:none, 'underline')
+call s:hi('helpHyperTextEntry', s:cyan,   s:none, 'NONE')
+call s:hi('helpCommand',        s:blue,   s:none, 'NONE')
+call s:hi('helpExample',        s:green,  s:none, 'NONE')
+call s:hi('helpOption',         s:purple, s:none, 'NONE')
+
+" ============================================================================
+" Manpage syntax
+" ============================================================================
+
+call s:hi('manTitle',          s:fg,     s:none, 'bold')
+call s:hi('manSectionHeading', s:fg,     s:none, 'bold,underline')
+call s:hi('manSubHeading',     s:fg,     s:none, 'bold')
+call s:hi('manOptionDesc',     s:purple, s:none, 'NONE')
+call s:hi('manReference',      s:cyan,   s:none, 'NONE')
+call s:hi('manBold',           s:fg,     s:none, 'bold')
+call s:hi('manUnderline',      s:fg,     s:none, 'underline')
+
+" ============================================================================
+" Markdown syntax
+" ============================================================================
+
+call s:hi('markdownBold',       s:fg,    s:none, 'bold')
+call s:hi('markdownItalic',     s:fg,    s:none, 'italic')
+call s:hi('markdownStrike',     s:fg,    s:none, 'strikethrough')
+call s:hi('markdownLinkText',   s:cyan,  s:none, 'underline')
+call s:hi('markdownH1',         s:fg,    s:none, 'bold,underline')
+call s:hi('markdownH2',         s:fg,    s:none, 'bold,underline')
+call s:hi('markdownH3',         s:fg,    s:none, 'bold,underline')
+call s:hi('markdownH4',         s:fg,    s:none, 'bold,underline')
+call s:hi('markdownH5',         s:fg,    s:none, 'bold,underline')
+call s:hi('markdownH6',         s:fg,    s:none, 'bold,underline')
+call s:hi('markdownCode',       s:green, s:none, 'NONE')
+call s:hi('markdownCodeBlock',  s:green, s:none, 'NONE')
+call s:hi('markdownBlockquote', s:fg,    s:none, 'NONE')
 
 " ============================================================================
 " Rust syntax
@@ -304,7 +334,7 @@ if exists('*term_setansicolors')
         \ s:green[0],     
         \ s:yellow[0],    
         \ s:slate_blue[0],
-        \ s:purple[0],    
+        \ '#b4a0ff',    
         \ s:cyan[0],      
         \ s:fg[0],        
         \ s:fg_dim[0],    
@@ -312,7 +342,7 @@ if exists('*term_setansicolors')
         \ s:green[0],     
         \ s:yellow[0],    
         \ s:blue[0],      
-        \ '#b4a0ff',    
+        \ s:purple[0],    
         \ s:cyan[0],       
         \ '#e4e4e4',       
         \ ]
