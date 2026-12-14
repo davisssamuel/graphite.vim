@@ -1,7 +1,6 @@
 " Name:         graphite.vim
-" Description:  A colorscheme loosely based on Vim 8.0's 'slate', designed
-"               using Nikita Prokopov's principles for syntax highlighting:
-"               https://tonsky.me/blog/syntax-highlighting/
+" Description:  A minimal colorscheme designed using tonsky's principles for
+"               syntax highlighting: https://tonsky.me/blog/syntax-highlighting/
 " Maintainer:   davisssamuel
 " License:      MIT
 
