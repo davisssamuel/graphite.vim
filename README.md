@@ -1,4 +1,4 @@
-A colorscheme loosely based on Vim 8.0's 'slate', designed using [tonsky's principles](https://tonsky.me/blog/syntax-highlighting/) for syntax highlighting.
+A minimal colorscheme designed using tonsky's [principles for syntax highlighting](https://tonsky.me/blog/syntax-highlighting/). Loosely based on Vim 8.0's "slate".
 
 ---
 
@@ -30,10 +30,10 @@ git clone --depth=1 https://github.com/davisssamuel/graphite.vim ~/.vim/pack/plu
 Alternatively, if you want to use this colorscheme in your own, version-controlled dotfiles, use:
 
 ```
-git submodule add https://github.com/davisssamuel/graphite.vim .vim/pack/plugins/start/graphite
+git submodule add --depth=1 https://github.com/davisssamuel/graphite.vim .vim/pack/plugins/start/graphite
 ```
 
-NOTE: be sure to run this inside your dotfiles repo.
+NOTE: be sure to run this inside the root of your dotfiles repo.
 
 ---
 
