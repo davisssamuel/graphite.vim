@@ -1,7 +1,7 @@
 " Name:         graphite.vim
-" Description:  A colorscheme loosely based on Vim 8.0's 'slate', designed 
-"               using Nikita Prokopov's principles for syntax highlighting: 
-"               https://tonsky.me/blog/syntax-highlighting/ 
+" Description:  A colorscheme loosely based on Vim 8.0's 'slate', designed
+"               using Nikita Prokopov's principles for syntax highlighting:
+"               https://tonsky.me/blog/syntax-highlighting/
 " Maintainer:   davisssamuel
 " License:      MIT
 
@@ -193,8 +193,8 @@ call s:hi('Boolean',   s:purple, s:none, 'NONE')
 call s:hi('Float',     s:purple, s:none, 'NONE')
 
 " Strings and escapes
-call s:hi('String',       s:green, s:none, 'NONE')
-call s:hi('Character',    s:green, s:none, 'NONE')
+call s:hi('String',       s:green,      s:none, 'NONE')
+call s:hi('Character',    s:green,      s:none, 'NONE')
 call s:hi('SpecialChar',  s:moss_green, s:none, 'NONE')
 
 " Top-level definitions
@@ -229,23 +229,24 @@ call s:hi('StorageClass', s:fg, s:none, 'NONE')
 " Vimscript syntax
 " ============================================================================
 
-call s:hi('vimVarScope',     s:blue,   s:none, 'NONE')
-call s:hi('vimNotation',     s:purple, s:none, 'NONE')
-call s:hi('vimCommentTitle', s:yellow, s:none, 'bold')
+call s:hi('vimUserFunc',     s:blue,     s:none, 'NONE')
+call s:hi('vimVarScope',     s:fg_muted, s:none, 'NONE')
+call s:hi('vimNotation',     s:purple,   s:none, 'NONE')
+call s:hi('vimCommentTitle', s:yellow,   s:none, 'bold')
 
 " ============================================================================
 " Help syntax
 " ============================================================================
 
-call s:hi('helpHeadline',       s:fg,     s:none, 'bold')
+call s:hi('helpHeadline',       s:fg,       s:none, 'bold')
 call s:hi('helpSectionDelim',   s:fg_muted, s:none, 'NONE')
-call s:hi('helpURL',            s:cyan,   s:none, 'underline')
-call s:hi('helpHyperJump',      s:cyan,   s:none, 'underline')
-call s:hi('helpHyperTextJump',  s:cyan,   s:none, 'underline')
-call s:hi('helpHyperTextEntry', s:cyan,   s:none, 'NONE')
-call s:hi('helpCommand',        s:blue,   s:none, 'NONE')
-call s:hi('helpExample',        s:green,  s:none, 'NONE')
-call s:hi('helpOption',         s:purple, s:none, 'NONE')
+call s:hi('helpURL',            s:cyan,     s:none, 'underline')
+call s:hi('helpHyperJump',      s:cyan,     s:none, 'underline')
+call s:hi('helpHyperTextJump',  s:cyan,     s:none, 'underline')
+call s:hi('helpHyperTextEntry', s:cyan,     s:none, 'NONE')
+call s:hi('helpCommand',        s:blue,     s:none, 'NONE')
+call s:hi('helpExample',        s:green,    s:none, 'NONE')
+call s:hi('helpOption',         s:purple,   s:none, 'NONE')
 
 " ============================================================================
 " Manpage syntax
@@ -301,9 +302,9 @@ call s:hi('tomlTable', s:blue, s:none, 'NONE')
 " Python syntax
 " ============================================================================
 
-call s:hi('pythonEscape', s:moss_green, s:none, 'NONE')
-call s:hi('pythonFStringField', s:moss_green, s:none, 'NONE')
-call s:hi('pythonFStringDelimiter', s:green, s:none, 'NONE')
+call s:hi('pythonEscape',           s:moss_green, s:none, 'NONE')
+call s:hi('pythonFStringField',     s:moss_green, s:none, 'NONE')
+call s:hi('pythonFStringDelimiter', s:green,      s:none, 'NONE')
 
 " ============================================================================
 " C syntax
@@ -331,21 +332,21 @@ call s:hi('shDerefSimple', s:blue, s:none, 'NONE')
 
 if exists('*term_setansicolors')
     let g:terminal_ansi_colors = [
-        \ s:bg_alt[0],    
-        \ s:red[0],       
-        \ s:green[0],     
-        \ s:yellow[0],    
+        \ s:bg_alt[0],
+        \ s:red[0],
+        \ s:green[0],
+        \ s:yellow[0],
         \ s:slate_blue[0],
-        \ '#b4a0ff',    
-        \ s:cyan[0],      
-        \ s:fg[0],        
-        \ s:fg_dim[0],    
-        \ '#ff8787',      
-        \ s:green[0],     
-        \ s:yellow[0],    
-        \ s:blue[0],      
-        \ s:purple[0],    
-        \ s:cyan[0],       
-        \ '#e4e4e4',       
+        \ '#b4a0ff',
+        \ s:cyan[0],
+        \ s:fg[0],
+        \ s:fg_dim[0],
+        \ '#ff8787',
+        \ s:green[0],
+        \ s:yellow[0],
+        \ s:blue[0],
+        \ s:purple[0],
+        \ s:cyan[0],
+        \ '#e4e4e4',
         \ ]
 endif
