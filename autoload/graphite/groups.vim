@@ -178,10 +178,10 @@ function! graphite#groups#shared() abort
     call s:hi('Keyword',     p.fg, p.none, 'NONE')
 
     " Operators and punctuation
-    call s:hi('Operator',  p.fg,  p.none, 'NONE')
-    call s:hi('Delimiter', p.fg,  p.none, 'NONE')
-    call s:hi('Special',   p.fg,  p.none, 'NONE')
-    call s:hi('Error',     p.red, p.none, 'NONE')
+    call s:hi('Operator',  p.fg,        p.none, 'NONE')
+    call s:hi('Delimiter', p.fg_muted,  p.none, 'NONE')
+    call s:hi('Special',   p.fg,        p.none, 'NONE')
+    call s:hi('Error',     p.red,       p.none, 'NONE')
 
     " Preprocessor and storage
     call s:hi('PreProc',      p.fg, p.none, 'NONE')
@@ -244,6 +244,14 @@ function! graphite#groups#shared() abort
     call s:hi('markdownBlockquote', p.fg,    p.none, 'NONE')
 
     " ==========================================================================
+    " C syntax
+    " ==========================================================================
+
+    call s:hi('cInclude',  p.fg,   p.none, 'NONE')
+    call s:hi('cIncluded', p.fg,   p.none, 'NONE')
+    call s:hi('cOperator', p.blue, p.none, 'NONE')
+
+    " ==========================================================================
     " Rust syntax
     " ==========================================================================
 
@@ -259,20 +267,22 @@ function! graphite#groups#shared() abort
     call s:hi('tomlTable',              p.blue,       p.none, 'NONE')
 
     " ==========================================================================
+    " Go syntax
+    " ==========================================================================
+
+    call s:hi('goBuiltins',    p.blue, p.none, 'NONE')
+    call s:hi('goDeclaration', p.blue, p.none, 'NONE')
+
+    " ==========================================================================
     " Python syntax
     " ==========================================================================
 
+    call s:hi('pythonFStringField',     p.fg,         p.none, 'NONE')
     call s:hi('pythonEscape',           p.moss_green, p.none, 'NONE')
-    call s:hi('pythonFStringField',     p.moss_green, p.none, 'NONE')
-    call s:hi('pythonFStringDelimiter', p.green,      p.none, 'NONE')
-
-    " ==========================================================================
-    " C syntax
-    " ==========================================================================
-
-    call s:hi('cInclude',  p.fg,   p.none, 'NONE')
-    call s:hi('cIncluded', p.fg,   p.none, 'NONE')
-    call s:hi('cOperator', p.blue, p.none, 'NONE')
+    call s:hi('pythonFStringDelimiter', p.moss_green, p.none, 'NONE')
+    call s:hi('pythonDecorator',        p.blue,       p.none, 'NONE')
+    call s:hi('pythonBuiltin',          p.blue,       p.none, 'NONE')
+    call s:hi('pythonException',        p.red,        p.none, 'NONE')
 
     " ==========================================================================
     " Shell syntax
