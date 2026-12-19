@@ -1,4 +1,4 @@
-A minimal colorscheme designed using tonsky's [principles for syntax highlighting](https://tonsky.me/blog/syntax-highlighting/). 
+A minimal colorscheme designed using tonsky's [principles for syntax highlighting](https://tonsky.me/blog/syntax-highlighting/).
 
 Loosely based on Vim 8.0 "slate".
 
@@ -22,7 +22,7 @@ Obviously the colorscheme has defined more colors than these, but that is primar
 
 ---
 
-To install, run:
+To install in Vim, run:
 
 ```
 mkdir -p ~/.vim/pack/plugins/start
@@ -36,6 +36,22 @@ git submodule add --depth=1 https://github.com/davisssamuel/graphite.vim .vim/pa
 ```
 
 NOTE: be sure to run this inside the root of your dotfiles repo.
+
+Then, add the following to your `.vimrc`:
+
+```vim
+set termguicolors
+colorscheme graphite
+syntax enable
+```
+
+To install in Neovim (0.12+), add the following to your `init.lua`:
+
+```lua
+vim.pack.add({ "https://github.com/davisssamuel/graphite.vim" })
+vim.opt.termguicolors = true
+vim.cmd.colorscheme("graphite")
+```
 
 ---
 
