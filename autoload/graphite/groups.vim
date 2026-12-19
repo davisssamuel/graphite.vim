@@ -1,4 +1,4 @@
-function! s:hi(group, fg, bg, attr, ...) abort
+function! graphite#groups#hi(group, fg, bg, attr, ...) abort
     let l:cmd = 'hi ' . a:group
         \ . ' guifg=' . a:fg[0] . ' ctermfg=' . a:fg[1]
         \ . ' guibg=' . a:bg[0] . ' ctermbg=' . a:bg[1]
@@ -11,6 +11,7 @@ endfunction
 
 function! graphite#groups#shared() abort
     let p = graphite#palette#get()
+    let s:hi = function('graphite#groups#hi')
 
     " ==========================================================================
     " Base and cursor
@@ -190,113 +191,6 @@ function! graphite#groups#shared() abort
     call s:hi('StorageClass', p.fg, p.none, 'NONE')
 
     " ==========================================================================
-    " Vimscript syntax
-    " ==========================================================================
-
-    call s:hi('vimUserFunc',     p.blue,     p.none, 'NONE')
-    call s:hi('vimFunctionName', p.blue,     p.none, 'NONE')
-    call s:hi('vimVarScope',     p.fg_muted, p.none, 'NONE')
-    call s:hi('vimNotation',     p.purple,   p.none, 'NONE')
-    call s:hi('vimCommentTitle', p.yellow,   p.none, 'bold')
-
-    " ==========================================================================
-    " Help syntax
-    " ==========================================================================
-
-    call s:hi('helpHeadline',       p.fg,       p.none, 'bold')
-    call s:hi('helpSectionDelim',   p.fg_muted, p.none, 'NONE')
-    call s:hi('helpURL',            p.cyan,     p.none, 'underline')
-    call s:hi('helpHyperJump',      p.cyan,     p.none, 'underline')
-    call s:hi('helpHyperTextJump',  p.cyan,     p.none, 'underline')
-    call s:hi('helpHyperTextEntry', p.cyan,     p.none, 'NONE')
-    call s:hi('helpCommand',        p.blue,     p.none, 'NONE')
-    call s:hi('helpExample',        p.green,    p.none, 'NONE')
-    call s:hi('helpOption',         p.purple,   p.none, 'NONE')
-
-    " ==========================================================================
-    " Manpage syntax
-    " ==========================================================================
-
-    call s:hi('manTitle',          p.fg,     p.none, 'bold')
-    call s:hi('manSectionHeading', p.fg,     p.none, 'bold,underline')
-    call s:hi('manSubHeading',     p.fg,     p.none, 'bold')
-    call s:hi('manOptionDesc',     p.purple, p.none, 'NONE')
-    call s:hi('manReference',      p.cyan,   p.none, 'NONE')
-    call s:hi('manBold',           p.fg,     p.none, 'bold')
-    call s:hi('manUnderline',      p.fg,     p.none, 'underline')
-
-    " ==========================================================================
-    " Markdown syntax
-    " ==========================================================================
-
-    call s:hi('markdownBold',       p.fg,    p.none, 'bold')
-    call s:hi('markdownItalic',     p.fg,    p.none, 'italic')
-    call s:hi('markdownStrike',     p.fg,    p.none, 'strikethrough')
-    call s:hi('markdownLinkText',   p.cyan,  p.none, 'underline')
-    call s:hi('markdownH1',         p.fg,    p.none, 'bold,underline')
-    call s:hi('markdownH2',         p.fg,    p.none, 'bold,underline')
-    call s:hi('markdownH3',         p.fg,    p.none, 'bold,underline')
-    call s:hi('markdownH4',         p.fg,    p.none, 'bold,underline')
-    call s:hi('markdownH5',         p.fg,    p.none, 'bold,underline')
-    call s:hi('markdownH6',         p.fg,    p.none, 'bold,underline')
-    call s:hi('markdownCode',       p.green, p.none, 'NONE')
-    call s:hi('markdownCodeBlock',  p.green, p.none, 'NONE')
-    call s:hi('markdownBlockquote', p.fg,    p.none, 'NONE')
-
-    " ==========================================================================
-    " C syntax
-    " ==========================================================================
-
-    call s:hi('cInclude',  p.fg,   p.none, 'NONE')
-    call s:hi('cIncluded', p.fg,   p.none, 'NONE')
-    call s:hi('cOperator', p.blue, p.none, 'NONE')
-
-    " ==========================================================================
-    " Rust syntax
-    " ==========================================================================
-
-    call s:hi('rustStructure',          p.fg,         p.none, 'NONE')
-    call s:hi('rustEnum',               p.fg,         p.none, 'NONE')
-    call s:hi('rustTrait',              p.fg,         p.none, 'NONE')
-    call s:hi('rustType',               p.fg,         p.none, 'NONE')
-    call s:hi('rustAttribute',          p.fg_muted,   p.none, 'NONE')
-    call s:hi('rustModPathSep',         p.fg_muted,   p.none, 'NONE')
-    call s:hi('rustEscape',             p.moss_green, p.none, 'NONE')
-    call s:hi('rustStringContinuation', p.moss_green, p.none, 'NONE')
-    call s:hi('rustQuestionMark',       p.blue,       p.none, 'NONE')
-    call s:hi('tomlTable',              p.blue,       p.none, 'NONE')
-
-    " ==========================================================================
-    " Go syntax
-    " ==========================================================================
-
-    call s:hi('goBuiltins',    p.blue, p.none, 'NONE')
-    call s:hi('goDeclaration', p.blue, p.none, 'NONE')
-
-    " ==========================================================================
-    " Python syntax
-    " ==========================================================================
-
-    call s:hi('pythonFStringField',     p.fg,         p.none, 'NONE')
-    call s:hi('pythonEscape',           p.moss_green, p.none, 'NONE')
-    call s:hi('pythonFStringDelimiter', p.moss_green, p.none, 'NONE')
-    call s:hi('pythonDecorator',        p.blue,       p.none, 'NONE')
-    call s:hi('pythonBuiltin',          p.blue,       p.none, 'NONE')
-    call s:hi('pythonException',        p.red,        p.none, 'NONE')
-
-    " ==========================================================================
-    " Shell syntax
-    " ==========================================================================
-
-    call s:hi('shQuote',       p.green, p.none, 'NONE')
-    call s:hi('shDoubleQuote', p.green, p.none, 'NONE')
-    call s:hi('shSingleQuote', p.green, p.none, 'NONE')
-
-    call s:hi('shVariable',    p.fg,   p.none, 'NONE')
-    call s:hi('shDerefVar',    p.fg,   p.none, 'NONE')
-    call s:hi('shDerefSimple', p.blue, p.none, 'NONE')
-
-    " ==========================================================================
     " fzf.vim
     " ==========================================================================
 
@@ -345,7 +239,7 @@ function! graphite#groups#shared() abort
     call s:hi('GitSignsChangedelete', p.orange,   p.bg_alt, 'NONE')
     call s:hi('GitSignsUntracked',    p.fg_muted, p.bg_alt, 'NONE')
 
-    " Line number column (only used if numhl = true in gitsigns setup)
+    " Line number column (only used if `numhl = true` in gitsigns setup)
     call s:hi('GitSignsAddNr',          p.green,    p.bg_alt, 'NONE')
     call s:hi('GitSignsChangeNr',       p.yellow,   p.bg_alt, 'NONE')
     call s:hi('GitSignsDeleteNr',       p.red,      p.bg_alt, 'NONE')
@@ -353,7 +247,7 @@ function! graphite#groups#shared() abort
     call s:hi('GitSignsChangedeleteNr', p.orange,   p.bg_alt, 'NONE')
     call s:hi('GitSignsUntrackedNr',    p.fg_muted, p.bg_alt, 'NONE')
 
-    " Entire line highlights (only used if linehl = true in gitsigns setup)
+    " Entire line highlights (only used if `linehl = true` in gitsigns setup)
     call s:hi('GitSignsAddLn',          p.none, p.bg_highlight, 'NONE')
     call s:hi('GitSignsChangeLn',       p.none, p.bg_highlight, 'NONE')
     call s:hi('GitSignsDeleteLn',       p.none, p.bg_highlight, 'NONE')

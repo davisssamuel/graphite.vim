@@ -1,0 +1,12 @@
+let s:p = graphite#palette#get()
+let s:hi = function('graphite#groups#hi')
+
+call s:hi('helpHeadline',       s:p.fg,       s:p.none, 'bold')
+call s:hi('helpSectionDelim',   s:p.fg_muted, s:p.none, 'NONE')
+call s:hi('helpURL',            s:p.cyan,     s:p.none, 'underline')
+call s:hi('helpHyperJump',      s:p.cyan,     s:p.none, 'underline')
+call s:hi('helpHyperTextJump',  s:p.cyan,     s:p.none, 'underline')
+call s:hi('helpHyperTextEntry', s:p.cyan,     s:p.none, 'NONE')
+call s:hi('helpCommand',        s:p.blue,     s:p.none, 'NONE')
+call s:hi('helpExample',        s:p.green,    s:p.none, 'NONE')
+call s:hi('helpOption',         s:p.purple,   s:p.none, 'NONE')

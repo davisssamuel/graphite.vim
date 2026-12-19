@@ -1,0 +1,10 @@
+let s:p = graphite#palette#get()
+let s:hi = function('graphite#groups#hi')
+
+call s:hi('manTitle',          s:p.fg,     s:p.none, 'bold')
+call s:hi('manSectionHeading', s:p.fg,     s:p.none, 'bold,underline')
+call s:hi('manSubHeading',     s:p.fg,     s:p.none, 'bold')
+call s:hi('manBold',           s:p.fg,     s:p.none, 'bold')
+call s:hi('manUnderline',      s:p.fg,     s:p.none, 'underline')
+call s:hi('manOptionDesc',     s:p.purple, s:p.none, 'NONE')
+call s:hi('manReference',      s:p.cyan,   s:p.none, 'NONE')
