@@ -35,7 +35,7 @@ Alternatively, if you want to use this colorscheme in your own, version-controll
 git submodule add --depth=1 https://github.com/davisssamuel/graphite.vim .vim/pack/plugins/start/graphite
 ```
 
-NOTE: be sure to run this inside the root of your dotfiles repo.
+*NOTE: be sure to add submodules from the root of your dotfiles or Vim repo.*
 
 Then, add the following to your `.vimrc`:
 
@@ -61,12 +61,10 @@ To customize syntax highlighting for a specific language in Vim, add or modify a
 
 ```vim
 " Linking to an existing highlight group
-hi! link rustType      Identifier
 hi! link rustStructure Structure
 
 " Defining syntax highlighting with the built-ins
 let s:p = graphite#palette#get()
 let s:hi = function('graphite#groups#hi')
-call s:hi('rustAttribute',  s:p.fg_muted, s:p.none, 'NONE')
 call s:hi('rustModPathSep', s:p.fg_muted, s:p.none, 'NONE')
 ```
