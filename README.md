@@ -53,6 +53,20 @@ vim.opt.termguicolors = true
 vim.cmd.colorscheme("graphite")
 ```
 
+Terminal colorschemes can be found in `extras`.
+
 ---
 
-Terminal colorschemes can be found in `extras`.
+To customize syntax highlighting for a specific language in Vim, add or modify a file in `after/syntax`. You can link to an existing highlight group from `autoload/graphite/groups.vim` or use the built-in palette and helper function to define syntax highlighting.
+
+```vim
+" Linking to an existing highlight group
+hi! link rustType      Identifier
+hi! link rustStructure Structure
+
+" Defining syntax highlighting with the built-ins
+let s:p = graphite#palette#get()
+let s:hi = function('graphite#groups#hi')
+call s:hi('rustAttribute',  s:p.fg_muted, s:p.none, 'NONE')
+call s:hi('rustModPathSep', s:p.fg_muted, s:p.none, 'NONE')
+```
