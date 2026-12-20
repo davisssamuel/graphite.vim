@@ -4,7 +4,7 @@ Loosely based on Vim 8.0 "slate".
 
 ---
 
-Per the principles from the article, there are only 4 classes and 7 syntactic colors (the latter 3 for diagnostics):
+Per the principles in the article, there are only 4 classes and 7 syntactic colors (the latter 3 for diagnostics):
 
 - Green: strings
 - Purple:  statically known constants (numbers, symbols, keywords, booleans)
